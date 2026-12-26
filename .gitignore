@@ -1,0 +1,9 @@
+# arquivos locais / de build que não vão pro GitHub
+.space-build/
+.space-build-cvm/
+.space-build-cloudflare/
+.harness/
+audits/
+.DS_Store
+*.zip
+_site/
